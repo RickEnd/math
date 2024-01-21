@@ -1,5 +1,5 @@
 #include "s21_math.h"
-//Формула Маклорена для арктангенса
+// Формула Маклорена для арктангенса
 // arctan(x) = x - x^3/3 + x^5/5 - x^7/7 + ..
 long double s21_atan(double x) {
   long double result = 0.;
